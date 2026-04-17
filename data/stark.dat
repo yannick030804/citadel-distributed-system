@@ -1,0 +1,11 @@
+Stark
+./data/stark
+1
+172.16.214.21
+8256
+--- ROUTES ---
+DEFAULT 172.16.214.21 8255
+Targaryen 172.16.214.21 8255
+Velaryon *.*.*.* 0
+Blackwood *.*.*.* 0
+Dustin *.*.*.* 0

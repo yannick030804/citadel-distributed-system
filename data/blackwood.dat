@@ -1,0 +1,11 @@
+Blackwood
+./data/blackwood
+2
+172.16.214.18
+8420
+--- ROUTES ---
+DEFAULT 172.16.214.18 8257
+Velaryon *.*.*.* 0
+Dustin 172.16.214.18 8257
+Stark *.*.*.* 0
+Targaryen *.*.*.* 0

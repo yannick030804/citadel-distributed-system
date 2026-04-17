@@ -1,0 +1,11 @@
+Velaryon
+./data/velaryon
+2
+172.16.214.20
+8258
+--- ROUTES ---
+DEFAULT 172.16.214.21 8255
+Stark *.*.*.* 0
+Dustin *.*.*.* 0
+Blackwood *.*.*.* 0
+Targaryen 172.16.214.21 8255

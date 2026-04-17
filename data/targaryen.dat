@@ -1,0 +1,11 @@
+Targaryen
+./data/targaryen
+3
+172.16.214.21
+8255
+--- ROUTES ---
+DEFAULT 172.16.214.18 8257
+Stark 172.16.214.21 8256
+Blackwood *.*.*.* 0
+Dustin 172.16.214.18 8257
+Velaryon 172.16.214.20 8258
